@@ -1,0 +1,83 @@
+/*
+Name: [Your Name]
+Course: Web Programming
+Assignment: Client Server CA - Granny's Pies
+Description: Styles for the Lemon Meringue Pie recipe page.
+*/
+
+/* Recipe stylesheet for Grandma's Lemon Meringue Pie */
+
+/* Body */
+body{
+  background-color: #ffffff; /* required white background */
+  color: #404040; /* required text color */
+  font-family: Georgia, serif; /* required font */
+  font-size: 11pt; /* required size */
+  margin: 1rem;
+  background-image: url("images/bg.png");
+  background-repeat: repeat;
+}
+
+/* Main Heading */
+h1{
+  text-align: center;
+  background-color: #F0F0F0;
+  color: #A4A400;
+  font-family: Georgia, serif;
+  font-size: 22pt;
+  font-weight: bold;
+  display: inline-block; /* tight heading background */
+  padding: 6px 10px;
+  letter-spacing: 0.25em;
+}
+
+/* Other Headings */
+h2, h3, h4{
+  text-align: left;
+  background-color: #F0F0F0;
+  color: #A4A400;
+  font-family: Georgia, serif;
+  font-size: 18pt;
+  text-decoration: underline;
+  display: inline-block; /* tight heading background */
+  padding: 4px 8px;
+  letter-spacing: 0.25em;
+}
+
+/* Links */
+a{ color: #A4A400; }
+
+a:visited{ color: #8a8a00; }
+
+/* User Comments */
+.comment{
+  background-color: #FFFFA8;
+  font-style: italic;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 4px;
+}
+
+/* Image Styling */
+figure{ margin: 1rem 0; text-align:center; }
+figure img{ display:block; margin:0 auto; width:100%; max-width:480px; height:auto; border-radius:6px; }
+figcaption{ font-size: 10pt; color: #666; margin-top:6px; }
+
+/* Ingredients custom bullet */
+ul.ingredients{ list-style-image: url("images/bullet.png"); }
+
+/* Ensure lists elsewhere also use custom bullets */
+ul{ list-style-image: url("images/bullet.png"); }
+
+/* Small layout helpers */
+section{ margin: 1rem 0; }
+ol{ margin-left: 1.2rem; }
+ul{ margin-left: 1.2rem; }
+
+/* Blockquote-like comments style (keeps it yellow and quoted) */
+blockquote.comment{ quotes: '"' '"'; }
+blockquote.comment:before{ content: open-quote; }
+blockquote.comment:after{ content: close-quote; }
+
+/* Accessibility: focus styles */
+a:focus{ outline: 3px solid rgba(164,164,0,0.2); outline-offset:2px; }

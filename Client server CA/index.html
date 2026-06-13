@@ -1,0 +1,131 @@
+<!--
+Name: [Your Name]
+Course: Web Programming
+Assignment: Client Server CA - Granny's Pies
+Description: Homepage for Granny's Pies with links and featured products.
+-->
+<!doctype html>
+<!-- Granny's Pies - Homepage -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Granny's Pies — Home</title>
+  <link rel="icon" href="images/favicon.ico">
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <!-- Header with company title and navigation -->
+  <header class="site-header">
+    <div class="wrap">
+      <h1 class="brand">Granny's Pies</h1>
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="pie.html">Lemon Meringue</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero section -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <h2>Handmade Pies, Just Like Granny Made</h2>
+        <p>Small-batch, wood-fired crusts and nostalgic flavours. Try our signature Lemon Meringue.</p>
+        <p><a class="btn" href="pie.html">View Recipe &rarr;</a></p>
+      </div>
+      <div class="hero-image" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <!-- About section -->
+  <main>
+    <section id="about" class="about wrap">
+      <!-- About: story of Granny's Pies -->
+      <article>
+        <h3>About Granny</h3>
+        <p>Granny started baking in a cozy kitchen with one mission: make people smile with pie. We still use the same recipes and local ingredients.</p>
+      </article>
+      <aside>
+        <h4>Hours</h4>
+        <p>Mon–Sat: 8am–4pm<br>Sun: Closed</p>
+      </aside>
+    </section>
+
+    <!-- Featured pies section -->
+    <section class="featured wrap">
+      <h3>Featured Pies</h3>
+      <div class="products">
+        <article class="product">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='280'%3E%3Crect width='100%25' height='100%25' fill='%23FDEBD0'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia' font-size='22' fill='%239B6B00'%3ELemon Meringue%3C/text%3E%3C/svg%3E" alt="Lemon Meringue Pie">
+          <h4>Lemon Meringue</h4>
+          <p>Bright, tangy, and cloud-like meringue.</p>
+          <p><a class="card-link" href="pie.html">View recipe</a></p>
+        </article>
+        <article class="product">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='280'%3E%3Crect width='100%25' height='100%25' fill='%23FFEFEF'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia' font-size='22' fill='%23A40000'%3ERaspberry%3C/text%3E%3C/svg%3E" alt="Raspberry Pie">
+          <h4>Raspberry</h4>
+          <p>Seasonal berries and flaky crust.</p>
+        </article>
+        <article class="product">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='280'%3E%3Crect width='100%25' height='100%25' fill='%23FFF5E6'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia' font-size='22' fill='%23806B00'%3EApple%3C/text%3E%3C/svg%3E" alt="Apple Pie">
+          <h4>Classic Apple</h4>
+          <p>Warm spices, tender apples.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact section -->
+    <section id="contact" class="contact wrap">
+      <h3>Contact Us</h3>
+      <p>Questions, orders, or catering? Send us a note and Granny will reply when she's done with the next pie.</p>
+      <address>
+        Granny's Pies<br>
+        12 Orchard Lane<br>
+        Hometown, HT 12345<br>
+        <a href="mailto:hello@grannyspies.example">hello@grannyspies.example</a>
+      </address>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <img src="images/logo.png" alt="Granny's Pies logo" class="footer-logo">
+        <p>Handmade pies and nostalgic recipes — baked with love.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="pie.html">Lemon Meringue</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Contact</h4>
+        <address>
+          12 Orchard Lane<br>
+          Hometown, HT 12345<br>
+          <a href="mailto:hello@grannyspies.example">hello@grannyspies.example</a>
+        </address>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <p>&copy; 2012 Granny's Pies — All rights reserved.</p>
+      <div class="badges">
+        <a href="https://validator.w3.org/check?uri=referer" target="_blank" rel="noopener">
+          <img src="https://www.w3.org/html/logo/badge/html5-badge-h-solo.png" alt="HTML5 validation badge">
+        </a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
